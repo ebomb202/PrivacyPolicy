@@ -61,12 +61,12 @@
 <body>
   <main>
     <h1>Song Discovery Privacy Policy</h1>
-    <p class="meta">Effective date: August 17, 2026</p>
+    <p class="meta">Effective date: August 21, 2026</p>
 
     <p>
       Song Discovery (“the App”) helps you discover music by searching songs, exploring vibes,
-      listening to short previews, and opening tracks in Apple Music. This policy explains what
-      information the App uses and how it is handled.
+      identifying songs playing nearby, listening to short previews, and opening tracks in Apple Music or Spotify.
+      This policy explains what information the App uses and how it is handled.
     </p>
 
     <div class="card">
@@ -79,6 +79,7 @@
     <p>The App is designed to collect as little information as possible.</p>
     <ul>
       <li><strong>Search text you type</strong> — such as song titles, artist names, or vibe descriptions — is sent to external music services to retrieve search results and recommendations.</li>
+      <li><strong>Microphone audio (optional)</strong> — only when you tap Identify. Short ambient audio is processed on-device / via Apple’s ShazamKit to match a song. The App does not keep microphone recordings.</li>
       <li><strong>Technical data needed for network requests</strong> — such as your IP address — may be processed by those third-party services when your device contacts them. The App does not store this information on its own servers because the App has no backend servers.</li>
       <li><strong>Cached media</strong> — album artwork and audio preview files may be temporarily cached on your device by the App or iOS to improve performance.</li>
     </ul>
@@ -86,7 +87,8 @@
     <ul>
       <li>Name, email address, or contact information</li>
       <li>Precise location</li>
-      <li>Contacts, photos, microphone recordings, or camera data</li>
+      <li>Contacts, photos, or camera data</li>
+      <li>Persistent microphone recordings (audio is used only for live identification)</li>
       <li>Health, financial, or government ID information</li>
       <li>Advertising identifiers for tracking</li>
     </ul>
@@ -95,9 +97,11 @@
     <p>Information is used only to operate the App, including:</p>
     <ul>
       <li>Searching for songs and artists</li>
+      <li>Identifying songs playing nearby (when you choose Identify)</li>
       <li>Generating similar-song and vibe-based recommendations</li>
       <li>Loading album artwork and playing 30-second song previews when available</li>
-      <li>Opening selected songs in the Apple Music app or website</li>
+      <li>Opening selected songs in Apple Music or Spotify</li>
+      <li>Creating playlists in Apple Music or Spotify when you choose Export</li>
     </ul>
 
     <h2>Third-Party Services</h2>
@@ -105,18 +109,26 @@
     <ul>
       <li><strong>Apple iTunes Search API</strong> — song search, metadata, artwork, and preview URLs</li>
       <li><strong>Deezer API</strong> — related-artist data used for recommendations</li>
-      <li><strong>Apple Music</strong> — when you choose to open a song outside the App</li>
+      <li><strong>Last.fm API</strong> — listener-based similar tracks, artists, and tagged top tracks used for recommendations</li>
+      <li><strong>Apple Music / Media Library</strong> — when you open songs or export a playlist to Apple Music</li>
+      <li><strong>ShazamKit</strong> — when you use Identify to match ambient audio to a song</li>
+      <li><strong>Spotify Accounts &amp; Web API</strong> — when you sign in and export a playlist to Spotify</li>
     </ul>
     <p>
       These services are operated by third parties and have their own privacy policies.
-      We do not control how they process data. Please review Apple’s and Deezer’s privacy policies
+      We do not control how they process data. Please review Apple’s, Deezer’s, Last.fm’s, and Spotify’s privacy policies
       for more information.
+    </p>
+    <p>
+      If you connect Spotify, the App stores Spotify access and refresh tokens on your device only so it can
+      create playlists on your behalf. You can sign out in Settings at any time.
     </p>
 
     <h2>Data Storage and Retention</h2>
     <p>
-      The App stores some data locally on your device only, such as cached artwork and recent in-memory
-      search results to improve speed. This local data is not transmitted to the developer.
+      The App stores some data locally on your device only, such as cached artwork, playlists you create,
+      streaming preferences, and (if you connect Spotify) Spotify tokens needed for playlist export.
+      This local data is not transmitted to the developer.
       You can remove the App from your device to delete locally stored App data.
     </p>
 
@@ -129,7 +141,9 @@
     <h2>Your Choices</h2>
     <ul>
       <li>You choose what to search for in the App.</li>
-      <li>Opening Apple Music is optional and happens only when you tap an Apple Music link.</li>
+      <li>Song identification is optional and uses the microphone only when you tap Identify. You can deny or revoke microphone access in iOS Settings.</li>
+      <li>Opening Apple Music or Spotify is optional and happens only when you choose to.</li>
+      <li>Connecting Spotify for playlist export is optional; you can sign out in Settings.</li>
       <li>You can stop using the App or delete it at any time.</li>
     </ul>
 
@@ -155,4 +169,3 @@
   </main>
 </body>
 </html>
-
