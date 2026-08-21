@@ -11,7 +11,7 @@
       --muted: #6e6e73;
       --bg: #ffffff;
       --card: #f5f5f7;
-      --accent: #b8860b;
+      --accent: #fa243c;
     }
     @media (prefers-color-scheme: dark) {
       :root {
@@ -79,6 +79,7 @@
     <p>The App is designed to collect as little information as possible.</p>
     <ul>
       <li><strong>Search text you type</strong> — such as song titles, artist names, or vibe descriptions — is sent to external music services to retrieve search results and recommendations.</li>
+      <li><strong>Song metadata for recommendations</strong> — title, artist, genre, and related catalog fields may be sent to Last.fm and (if configured) Google Gemini so the App can suggest similar tracks by listening data and feel.</li>
       <li><strong>Microphone audio (optional)</strong> — only when you tap Identify. Short ambient audio is processed on-device / via Apple’s ShazamKit to match a song. The App does not keep microphone recordings.</li>
       <li><strong>Technical data needed for network requests</strong> — such as your IP address — may be processed by those third-party services when your device contacts them. The App does not store this information on its own servers because the App has no backend servers.</li>
       <li><strong>Cached media</strong> — album artwork and audio preview files may be temporarily cached on your device by the App or iOS to improve performance.</li>
@@ -110,13 +111,14 @@
       <li><strong>Apple iTunes Search API</strong> — song search, metadata, artwork, and preview URLs</li>
       <li><strong>Deezer API</strong> — related-artist data used for recommendations</li>
       <li><strong>Last.fm API</strong> — listener-based similar tracks, artists, and tagged top tracks used for recommendations</li>
+      <li><strong>Google Gemini API</strong> — optional; used only to infer mood/feel and re-rank recommendation candidates when you add an API key</li>
       <li><strong>Apple Music / Media Library</strong> — when you open songs or export a playlist to Apple Music</li>
       <li><strong>ShazamKit</strong> — when you use Identify to match ambient audio to a song</li>
       <li><strong>Spotify Accounts &amp; Web API</strong> — when you sign in and export a playlist to Spotify</li>
     </ul>
     <p>
       These services are operated by third parties and have their own privacy policies.
-      We do not control how they process data. Please review Apple’s, Deezer’s, Last.fm’s, and Spotify’s privacy policies
+      We do not control how they process data. Please review Apple’s, Deezer’s, Last.fm’s, Spotify’s, and (if used) Google’s privacy policies
       for more information.
     </p>
     <p>
